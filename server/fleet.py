@@ -204,7 +204,7 @@ class Flotte:
                 {"role": "user",
                  "content": "Reprends EXACTEMENT là où tu t'es arrêté, sans "
                             "répéter la moindre phrase déjà écrite, même "
-                            "style, jusqu'à la fin naturelle."]}
+                            "style, jusqu'à la fin naturelle."}]
             suite, fini = await self._call_detail(chain, max_tokens,
                                                   temperature)
             texte = self._fusion(texte, suite)
